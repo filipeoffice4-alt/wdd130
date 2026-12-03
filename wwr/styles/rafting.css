@@ -140,38 +140,6 @@ header nav a:hover {
 }
 
 /*===== Information ====*/
-.contact-layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 24px;
-    align-items: start;
-}
-
-.contact-layout h2 {
-    text-align: center;
-}
-
-.Map iframe {
-    display: block;
-    width: 100%;
-    height: 300px;
-    border: 0;
-}
-
-.Request form {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    padding: 16px;
-    border-radius: 12px;
-    background-color: var(--surface-color);
-    border: 2px solid var(--third-color);
-}
-
-.Request label {
-    font-weight: bold;
-    color: var(--accent1-color);
-}
 
 input,
 select,
@@ -195,36 +163,6 @@ textarea:focus {
 input[type="radio"],
 input[type="checkbox"] {
     width: auto;
-}
-
-.Request fieldset div,
-.Request form > div {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.Request fieldset {
-    border: none;
-}
-
-.Request legend {
-    font-weight: bold;
-}
-
-.Request button {
-    padding: 0.7rem;
-    font-size: 1rem;
-    font-weight: bold;
-    color: var(--accent1-color);
-    background-color: var(--secondary-color);
-    border: none;
-    border-radius: 6px;
-    cursor: pointer;
-}
-
-.Request button:hover {
-    background-color: var(--secondary-dark-color);
 }
 
 main section {
@@ -402,4 +340,88 @@ tbody tr:nth-child(even) {
     color: var(--accent1-color);
     font-weight: bold;
     text-decoration: none;
+}
+
+/* ===== Contact page ===== */
+
+/* Company name and contact info centered, like the wireframe */
+.contact-intro {
+    text-align: center;
+}
+
+.contact-intro address {
+    font-style: normal;
+}
+
+/* Map on the left, form on the right (stacks on small screens) */
+.contact-main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    align-items: start;
+}
+
+.contact-map iframe {
+    display: block;
+    width: 100%;
+    height: 350px;
+    border: 0;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    box-sizing: border-box;
+    font: inherit;
+}
+
+.contact-form fieldset {
+    padding: 8px;
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+}
+
+.contact-form button {
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 8px;
+    background-color: var(--secondary-color);
+    color: var(--accent1-color);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Team box with light background, as in the wireframe */
+.team {
+    text-align: center;
+    border: 2px solid var(--primary-color);
+    border-radius: 8px;
+    background-color: var(--accent2-color);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+}
+
+.team-grid figure {
+    margin: 0;
+}
+
+.team-grid img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
 }

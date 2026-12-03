@@ -4,8 +4,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us |The Whitewater Rafting </title>
-    <meta name="description" content="Provides contact information and a form to obtain user input including questions and comments.">
+    <title>Contact Us | Exciting Expeditions</title>
+    <meta name="description" content="Contact Exciting Expeditions for general questions, reservations or website suggestions. Find our address, phone, email, map and meet our guides.">
     <meta name="author" content="Filipe Araújo">
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
@@ -22,80 +22,80 @@
             </ul>
         </nav>
     </header>
+
     <main>
-        <h1>Exciting Expeditions</h1>
-        <div class="contact-layout">
-            <div class="lleft-side">
-                <section class="Information">
-                    <h2>Contact Information</h2>
-                    <p>Phone: 015997669499</p>
-                    <p>Address: Av. Vereador João Martins dos Santos, Av. Boa Esperança, Número 242, Barra do Turvo - SP, 11955-000</p>
-                    <p>Email: <a href="mailto:contact@excitingexpeditions.com">contact@excitingexpeditions.com</a></p>
-                </section>
-                <section class="Map">
-                    <h2> Find us</h2>
-                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1955.2745236236667!2d-48.49929995011918!3d-24.818173337805145!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94db4d189fc712af%3A0x65353526f17531e5!2sRafting!5e0!3m2!1sen!2sbr!4v1795825952822!5m2!1sen!2sbr" width="300" height="300" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                </section>
-            </div>
-            <section class="Request">
-                <h2>Request Information</h2>
+        <section class="contact-intro">
+            <h1>Exciting Expeditions</h1>
+            <address>
+                <p>Av. Vereador João Martins dos Santos, Av. Boa Esperança, Número 242, Barra do Turvo - SP, 11955-000</p>
+                <p>Phone: 015997669499</p>
+                <p>Email: <a href="mailto:contact@excitingexpeditions.com">contact@excitingexpeditions.com</a></p>
+            </address>
+        </section>
+
+        <div class="contact-main">
+            <section class="contact-map">
+                <h2>Find Us</h2>
+                <iframe title="Map showing the location of Exciting Expeditions" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1955.2745236236667!2d-48.49929995011918!3d-24.818173337805145!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94db4d189fc712af%3A0x65353526f17531e5!2sRafting!5e0!3m2!1sen!2sbr!4v1795825952822!5m2!1sen!2sbr" width="400" height="350" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </section>
+
+            <section class="contact-form">
+                <h2>Send Us a Message</h2>
                 <form action="#" method="post">
                     <label for="name">Name</label>
-                    <input type="text" id="name" name="name" required>
+                    <input type="text" id="name" name="name" placeholder="Your name" required>
 
                     <label for="email">Email</label>
-                    <input type="email" id="email" name="email" required>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
 
-                    <label for="purpose">Contact Purpose</label>
-                    <select id="purpose" name="purpose">
-                        <option value="" selected disabled>Choose One ...</option>
-                        <option value="General">General Inquiry</option>
-                        <option value="Reservation">Reservation Question</option>
-                        <option value="Suggestion">Website Suggestion</option>
-                    </select>
                     <fieldset>
-                        <legend>How did you hear about us?</legend>
+                        <legend>Message Purpose</legend>
                         <div>
-                            <input type="radio" id="heard-friend" name="heard-from" value="Friend">
-                            <label for="heard-friend">A friend</label>
+                            <input type="radio" id="purpose-general" name="purpose" value="General" required>
+                            <label for="purpose-general">General Inquiry</label>
                         </div>
                         <div>
-                            <input type="radio" id="heard-social" name="heard-from" value="Social media">
-                            <label for="heard-social">Social media</label>
+                            <input type="radio" id="purpose-reservation" name="purpose" value="Reservation">
+                            <label for="purpose-reservation">Reservation Question</label>
                         </div>
                         <div>
-                            <input type="radio" id="heard-search" name="heard-from" value="Online search">
-                            <label for="heard-search">Online search</label>
+                            <input type="radio" id="purpose-suggestion" name="purpose" value="Suggestion">
+                            <label for="purpose-suggestion">Website Suggestion</label>
                         </div>
                     </fieldset>
-                    <label for="Text-Message">Message</label>
-                    <textarea name="Text-Message" id="Text-Message" rows="4"></textarea>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Type here"></textarea>
+
                     <div>
                         <input type="checkbox" id="newsletter" name="newsletter" value="yes">
-                        <label for="newsletter">Send me news and trip offers</label>
+                        <label for="newsletter">Please subscribe me to the monthly newsletter</label>
                     </div>
-                    <button type="submit">Send</button>
+
+                    <button type="submit">Get in Touch!</button>
                 </form>
             </section>
-            <section class="employees">
-                <h2>Meet Our Team</h2>
-                <div class="adventures">
-                    <figure>
-                        <img src="images/employee1.jpg" alt="Lead guide smiling on a raft">
-                        <figcaption>Gary – Oldest Lead Guide</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="images/employee2.jpg" alt="Lead guide smiling on a raft">
-                        <figcaption>Mary – Principal Lead Guide</figcaption>
-                    </figure>
-                    <figure>
-                        <img src="images/employee3.jpg" alt="Lead guide smiling on a raft">
-                        <figcaption>Pedro –New Lead Guide</figcaption>
-                    </figure>
-                </div>
-            </section>
         </div>
+
+        <section class="team">
+            <h2>We Are Here to Serve You</h2>
+            <div class="team-grid">
+                <figure>
+                    <img src="images/employee1.jpg" alt="Gary, our oldest lead guide, smiling on a raft">
+                    <figcaption>Gary – Oldest Lead Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee2.jpg" alt="Mary, our principal lead guide, smiling on a raft">
+                    <figcaption>Mary – Principal Lead Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/employee3.jpg" alt="Pedro, our new lead guide, smiling on a raft">
+                    <figcaption>Pedro – New Lead Guide</figcaption>
+                </figure>
+            </div>
+        </section>
     </main>
+
     <footer>
         <p>&copy; 2026 Exciting Expeditions | Filipe Araújo</p>
         <nav class="socialmedia">
