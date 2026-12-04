@@ -10,9 +10,14 @@
     --heading-font: Georgia, "Times New Roman", serif;
     --body-font: Arial, Helvetica, sans-serif;
     --sky-color: #9fd3ea;
+    --white-color: #ffffff;
+    --shadow-color: rgba(0, 0, 0, 0.2);
 }
 
-/* #88adc0 */
+thead th {
+    color: var(--white-color);
+}
+
 /* ===== Reset do box model ===== */
 * {
     margin: 0;
