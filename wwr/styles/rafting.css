@@ -15,7 +15,9 @@
 }
 
 thead th {
+    background-color: var(--primary-color);
     color: var(--white-color);
+    /* era #ffffff */
 }
 
 /* ===== Reset do box model ===== */

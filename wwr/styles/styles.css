@@ -1,3 +1,19 @@
+/* Same color palette and fonts as the rafting site (rafting.css) */
+:root {
+    --primary-color: #0b5d8a;
+    --secondary-color: #f2a541;
+    --third-color: #c8e8f6;
+    --accent1-color: #1b2a35;
+    --accent2-color: #e8f3f8;
+    --white-color: #ffffff;
+    --shadow-color: rgb(27 42 53 / 0.35);
+
+    /* Copy these two values from the :root of rafting.css */
+    --heading-font: Georgia, serif;
+    --body-font: Arial, sans-serif;
+}
+
+/* Centered layout with the same width as the rafting site */
 header,
 .grid,
 footer {
@@ -5,29 +21,32 @@ footer {
     margin: 0 auto;
 }
 
+/* Page background and text color, like the rafting pages */
 body {
-    background-color: #F4FAF1;
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+    font-family: var(--body-font);
 }
 
+/* Main title: primary blue with a secondary orange line */
 h1 {
-    border-bottom: 2px solid #37f580;
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--secondary-color);
 }
 
-h1 {
-    color: #009739;
-}
-
-h1 {
-    color: #009739;
-    border-bottom: 2px solid #37f580;
+h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
 }
 
 .grid {
     display: grid;
 }
 
+/* Navigation bar in the rafting primary color */
 nav {
-    background-color: steelblue;
+    background-color: var(--primary-color);
     padding: 1rem;
     display: flex;
     justify-content: space-evenly;
@@ -40,23 +59,31 @@ nav a {
     text-decoration: none;
     font-size: 1.2rem;
     font-weight: 700;
-    color: #FEDD00;
-    ;
+    color: var(--white-color);
 }
 
+nav a:hover {
+    color: var(--secondary-color);
+}
+
+/* Side box (Brasil) keeps the highlight style, now in the site colors */
 aside {
     width: 18rem;
     margin: 1.5rem;
-    border: 2px solid #009739;
+    border: 2px solid var(--primary-color);
     padding: 1.25rem;
-    background-color: #FEDD00;
-    color: #002776;
+    background-color: var(--secondary-color);
+    color: var(--accent1-color);
     text-align: center;
 }
 
 aside {
     grid-column: 1;
     grid-row: 1;
+}
+
+aside h2 {
+    color: var(--accent1-color);
 }
 
 main {
@@ -68,15 +95,18 @@ aside img {
     height: auto;
 }
 
+/* Profile photo with border and shadow */
 main img {
     width: 150px;
     height: auto;
-    border: 3px solid #009739;
+    border: 3px solid var(--primary-color);
     padding: 5px;
-    box-shadow: 4px 4px 8px rgb(0 39 118 / 0.35);
+    box-shadow: 4px 4px 8px var(--shadow-color);
 }
 
-/* */
+main a {
+    color: var(--primary-color);
+}
 
 p {
     padding: 0;
@@ -84,6 +114,6 @@ p {
 
 footer {
     margin-top: 2rem;
-    border-top: 2px solid #009739;
+    border-top: 2px solid var(--primary-color);
     text-align: center;
 }
