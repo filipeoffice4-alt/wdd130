@@ -12,6 +12,8 @@
     --sky-color: #9fd3ea;
     --white-color: #ffffff;
     --shadow-color: rgba(0, 0, 0, 0.2);
+    --white-color: #ffffff;
+    --shadow-color: rgb(27 42 53 / 0.35);
 }
 
 thead th {
@@ -431,4 +433,138 @@ tbody tr:nth-child(even) {
     height: 150px;
     object-fit: cover;
     border-radius: 50%;
+}
+
+/* ===== Home page (same color palette as the other pages) ===== */
+
+/* Hero: full-width image with the heading placed over it */
+.home .hero {
+    position: relative;
+}
+
+.home .hero img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-bottom: 4px solid var(--secondary-color);
+}
+
+.home .hero h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 90%;
+    margin: 0;
+    padding: 16px 24px;
+    text-align: center;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+/* Section headings: primary color with a secondary underline */
+.home h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+.home .home-intro {
+    text-align: center;
+}
+
+/* Grid layout: 3 cards that wrap on small screens */
+.home .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+/* Call to action and newsletter side by side */
+.home .home-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 16px;
+    align-items: start;
+}
+
+/* Cards: same style as the trip cards */
+.home .feature-card,
+.home .newsletter {
+    margin: 0;
+    border: 2px solid var(--primary-color);
+    border-radius: 8px;
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+}
+
+.home .feature-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.home .feature-card img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.home .feature-card h3 {
+    padding: 8px 16px 0;
+    color: var(--primary-color);
+}
+
+.home .feature-card ul {
+    padding: 8px 16px 16px 40px;
+}
+
+/* Call to action: strong box in the primary color */
+.home .cta {
+    margin: 0;
+    padding: 16px;
+    border-radius: 8px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+}
+
+.home .cta h2 {
+    color: var(--white-color);
+}
+
+/* Newsletter box */
+.home .newsletter {
+    padding: 16px;
+    box-shadow: 4px 4px 8px var(--shadow-color);
+}
+
+.home .newsletter form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.home .newsletter input[type="text"],
+.home .newsletter input[type="email"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    box-sizing: border-box;
+    font: inherit;
+}
+
+/* Buttons: secondary color with dark text, same as the Trips button */
+.home .cta-button,
+.home .newsletter button {
+    display: inline-block;
+    padding: 12px 24px;
+    border: 0;
+    border-radius: 8px;
+    background-color: var(--secondary-color);
+    color: var(--accent1-color);
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
 }
